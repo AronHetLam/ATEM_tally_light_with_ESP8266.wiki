@@ -1,0 +1,61 @@
+# Introduction to DIY guide. (__WORK IN PROGRESS - PROGRAMMING AND PARTS SECTIONS ARE COMPLETED__)
+Even though this is a DIY electronics project, no coding is required at all, and only a limited amount of soldering is needed. The D1 mini board (with the ESP8266 WiFi module) handles powering the chip via USB, and enables uploading the firmware over the same USB connection from PC or Mac.
+
+## Parts Needed
+As I bought my parts of a small Danish website those links would be invalid for most people. Instead, here are some Amazon links to similar components.
+- [D1 mini (ESP8266)](https://www.amazon.com/IZOKEE-NodeMcu-Internet-Development-Compatible/dp/B076F53B6S/ref=sr_1_4?dchild=1&keywords=d1+mini&qid=1593846640&sr=8-4) - Make sure to get one with 4M Bytes of flash
+- [RGB LED](https://www.amazon.com/EDGELEC-Tri-Color-Multicolor-Diffused-Resistors/dp/B077XGF3YR/ref=sr_1_2?dchild=1&keywords=RGB+led&qid=1593845014&sr=8-2)
+- USB to Micro USB cable and a 5V power source (one per unit).
+- And of cause solder and a soldering iron.
+
+## Soldering the circuit (__WORK IN PROGRESS - BASICS ARE THERE ALREADY__)
+
+The circuit itself is quite simple, but the size of it can make the soldering process a bit tricky. Please be careful not to burn your fingers. having something to hold the components in place while soldering is a great help.
+
+The LED has four pins - RED, GROUND, BLUE and GREEN - with the GROUND pin being the longest one. The pins for the colors needs to be connected with resistor, or else the LED will burn out too soon as the voltage would be too high.
+
+Connecting it as explained in this table makes is possible to not have to cross any wires on the back of the D1 mini to the LED. (the 120 Ohm resistors is what i had laying around that would lower the voltage enough - I think the 430 Ohm resistors included in the LED packet linked above would lover the voltage too much, and make for a weak light, if not no light at all. However, I'm not an expert in this area, and haven't done any tests...). 
+D1 mini pin | resistor | LED pin
+------------|----------|--------
+D0 | 120 Ohm | RED
+G | None | GROUND
+D1 | 120 Ohm | BLUE
+D2 | 120 Ohm | GREEN
+
+<img src="https://github.com/AronHetLam/ATEM_tally_light_with_ESP8266/blob/master/Wiki/DIY_guide/img/IMG_20200626_151429.jpg" alt="LED wireing (Yellow being the GREEN pin)" width="30%" height="30%">
+
+## Driver
+In order for the D1 mini to connect with your computer you need to install the following driver:
+- https://www.wemos.cc/en/latest/ch340_driver.html
+
+## Arduino IDE
+The Arduino IDE is used to program the D1 mini. You can download it for free at https://www.arduino.cc/en/Main/Software
+
+Once the Arduino IDE is installed two things needs to be done before we can program the D1 mini.
+
+### 1. setup ESP board manager
+In in order for the Arduino IDE to be able to program the D1 mini it needs a board manager to do so.
+
+1. Open the __Arduino__ IDE you just installed
+2. Open the __preferences__ window by selecting Files -> Preferences
+3. Copy and paste the following link into the "__Additional Boards Manager URLs:__" field. `https://arduino.esp8266.com/stable/package_esp8266com_index.json` Then close the preferences window.
+4. Open the __Boards Manager__ window in Tools -> Board:"_board name_" -> Boards Manager...
+5. search for __esp8266__ and hit install. Once done, close the Boards Manager window.
+6. Select "__LOLIN(WEMOS) D1 R2 & mini__" in the list of boards through Tools -> Board:"_board name_" -> ...
+
+### 2. Download Tally light program files
+Now we need to download the the files containing the program for the tally light.
+
+1. Download the latest release [here](https://github.com/AronHetLam/ATEM_tally_light_with_ESP8266/releases/latest). Select __Source code (zip)__ and extract the zip files once the download has completed.
+2. Open the __Arduino__ sketch folder. By default created in __Documents/Arduino__ on your computer by the Arduino IDE.
+3. Copy and paste the __libraries__ and __ATEM_tally_light__ folder from the download into the __Arduino__ folder (A libraries folder might be there, in that case the content should merge. If not, copy the content of the libraries folder into the Documents/Arduino/libraries folder)
+
+### Programming the D1 mini
+By now you should be all set to program the D1 mini by following these steps.
+
+1. Open the __ATEM_tally_light.ino__ file with the Arduino IDE (placed in Documents/Arduino/ATEM_tally_light/ATEM_tally_light.ino)
+2. Check which COM ports ports are currently available in the Arduino IDE in Tools -> port -> _list of COM ports_ (if none, don't worry)
+3. Connect the D1 mini to your computer with a usb cable, and __select__ the new COM port that came up. You should now be connected to your board.
+4. Hit the __upload__ button (2nd button, with an arrow pointing right) and wait for the upload to finish. This can take a few minutes and red text will be shown in the console at the bottom of the window. It might show a few warnings but this is normal. The important part is that a small LED on the D1 mini board should start blinking after a while, while the console should print out percentages showing how far it is with uploading the program. It will tell you when it's done. 
+
+## Initial setup (__WORK IN PROGRESS - SEE README FOR BASIC DETAILS__) 
