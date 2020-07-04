@@ -1,4 +1,4 @@
-# Introduction to DIY guide. (__work in progress__)
+# Introduction to DIY guide. (work in progress)
 Even though this is a DIY electronics project, no coding is required at all, and only a limited amount of soldering is needed. The D1 mini board (with the ESP8266 WiFi module) handles powering the chip via USB, and enables uploading the firmware over the same USB connection from PC or Mac.
 
 ## Parts Needed
@@ -8,7 +8,7 @@ As I bought my parts of a small Danish website those links would be invalid for 
 - USB to Micro USB cable and a 5V power source (one per unit).
 - And of cause solder and a soldering iron.
 
-## Soldering the circuit (__WORK IN PROGRESS - BASICS ARE THERE ALREADY__)
+## Soldering the circuit (WORK IN PROGRESS)
 
 The circuit itself is quite simple, but the size of it can make the soldering process a bit tricky. Having something to hold the components in place while soldering is a great help.
 
@@ -58,5 +58,5 @@ By now you should be all set to program the D1 mini by following these steps.
 3. Connect the D1 mini to your computer with a usb cable, and __select__ the new COM port that came up. You should now be connected to your board.
 4. Hit the __upload__ button (2nd button, with an arrow pointing right) and wait for the upload to finish. This can take a few minutes and red text will be shown in the console at the bottom of the window. It might show a few warnings but this is normal. The important part is that a small LED on the D1 mini board should start blinking after a while, while the console should print out percentages showing how far it is with uploading the program. It will tell you when it's done. 
 
-## Initial setup (__WORK IN PROGRESS - SEE README FOR BASIC DETAILS__) 
+## Initial setup (WORK IN PROGRESS) 
 See __What does it do__ section in README
