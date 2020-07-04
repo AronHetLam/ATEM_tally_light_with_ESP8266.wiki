@@ -59,3 +59,4 @@ By now you should be all set to program the D1 mini by following these steps.
 4. Hit the __upload__ button (2nd button, with an arrow pointing right) and wait for the upload to finish. This can take a few minutes and red text will be shown in the console at the bottom of the window. It might show a few warnings but this is normal. The important part is that a small LED on the D1 mini board should start blinking after a while, while the console should print out percentages showing how far it is with uploading the program. It will tell you when it's done. 
 
 ## Initial setup (__WORK IN PROGRESS - SEE README FOR BASIC DETAILS__) 
+See __What does it do__ section in README
