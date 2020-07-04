@@ -1,1 +1,0 @@
-Welcome to the ATEM_tally_light_with_ESP8266 wiki!
