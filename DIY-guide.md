@@ -38,9 +38,14 @@ In in order for the Arduino IDE to be able to program the D1 mini it needs a boa
 
 1. Open the __Arduino__ IDE you just installed
 2. Open the __preferences__ window by selecting Files -> Preferences
-3. Copy and paste the following link into the "__Additional Boards Manager URLs:__" field. `https://arduino.esp8266.com/stable/package_esp8266com_index.json` Then close the preferences window.
+3. Copy and paste the following link into the "__Additional Boards Manager URLs:__" field.
+
+    `https://arduino.esp8266.com/stable/package_esp8266com_index.json`
+
+    Then close the preferences window.
+
 4. Open the __Boards Manager__ window in Tools -> Board:"_board name_" -> Boards Manager...
-5. search for __esp8266__ and hit install. Once done, close the Boards Manager window.
+5. search for __esp8266__ and click install. Once done, close the Boards Manager window.
 6. Select "__LOLIN(WEMOS) D1 R2 & mini__" in the list of boards through Tools -> Board:"_board name_" -> ...
 
 ### 2. Download Tally light program files
