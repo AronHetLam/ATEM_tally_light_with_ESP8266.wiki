@@ -1,10 +1,10 @@
-# Introduction to DIY guide. (__WORK IN PROGRESS - PROGRAMMING AND PARTS SECTIONS ARE COMPLETED__)
+# Introduction to DIY guide. (__work in progress__)
 Even though this is a DIY electronics project, no coding is required at all, and only a limited amount of soldering is needed. The D1 mini board (with the ESP8266 WiFi module) handles powering the chip via USB, and enables uploading the firmware over the same USB connection from PC or Mac.
 
 ## Parts Needed
-As I bought my parts of a small Danish website those links would be invalid for most people. Instead, here are some Amazon links to similar components.
-- [D1 mini (ESP8266)](https://www.amazon.com/IZOKEE-NodeMcu-Internet-Development-Compatible/dp/B076F53B6S/ref=sr_1_4?dchild=1&keywords=d1+mini&qid=1593846640&sr=8-4) - Make sure to get one with 4M Bytes of flash
-- [RGB LED](https://www.amazon.com/EDGELEC-Tri-Color-Multicolor-Diffused-Resistors/dp/B077XGF3YR/ref=sr_1_2?dchild=1&keywords=RGB+led&qid=1593845014&sr=8-2)
+As I bought my parts of a small Danish website those links would be invalid for most people. Instead, here are some Amazon links to similar components (__DISCLAIMER:__ I take no responsibility for the components you choose to buy, you do so at your own risk!).
+- [D1 mini (ESP8266)](https://www.amazon.com/IZOKEE-NodeMcu-Internet-Development-Compatible/dp/B076F53B6S/ref=sr_1_4?dchild=1&keywords=d1+mini&qid=1593846640&sr=8-4) - Make sure to get one with 4M Bytes of flash (not D1 mini lite with only 1M Byte flash!)
+- [RGB LED](https://www.amazon.com/EDGELEC-Tri-Color-Multicolor-Diffused-Resistors/dp/B077XGF3YR/ref=sr_1_2?dchild=1&keywords=RGB+led&qid=1593845014&sr=8-2) - I was able to buy them separately at home, but on Amazon i can only find packs with 100 LEDs...
 - USB to Micro USB cable and a 5V power source (one per unit).
 - And of cause solder and a soldering iron.
 
