@@ -13,7 +13,7 @@ As I bought my parts of a small Danish website those links would be invalid for 
 
 The circuit itself is quite simple, but the size of it can make the soldering process a bit tricky. Having something to hold the components in place while soldering is a great help.
 
-The LED has four pins - RED, GROUND, BLUE and GREEN - with the GROUND pin being the longest one. The pins for the colors needs to be connected with resistor, or else the LED will burn out too soon as the voltage would be too high. To avoid shorts you should insulate the connections to the LED with eg. shrink flex or electrical tape.
+The LED has four pins - RED, GROUND, GREEN and BLUE - with the GROUND pin being the longest one. The pins for the colors needs to be connected with a resistor, or else the LED will burn out too soon as the voltage would be too high. To avoid shorts you should insulate the connections to the LED with eg. shrink flex or electrical tape.
 
 Connecting it as explained in the below table makes is possible to not have to cross any wires on the back of the D1 mini to the LED, as shown in the image below. (the 120 Ohm resistors is what i had laying around that would lower the voltage enough - I think the 430 Ohm resistors included in the LED packet linked above would lover the voltage too much, and make for a weak light, if not no light at all. However, I'm not an expert in this area, and haven't done any tests...). 
 D1 mini pin | resistor | LED pin
