@@ -15,7 +15,7 @@ The circuit itself is quite simple, but the size of it can make the soldering pr
 
 The LED has four pins - RED, GROUND, GREEN and BLUE - with the GROUND pin being the longest one. The pins for the colors needs to be connected with a resistor, or else the LED will burn out too soon as the voltage would be too high. To avoid shorts you should insulate the connections to the LED with eg. shrink flex or electrical tape.
 
-Connecting it as explained in the below table makes is possible to not have to cross any wires on the back of the D1 mini to the LED, around that would lower the voltage enough - I think the 430 Ohm resistors included in the LED packet linked above would lover the voltage too much, and make for a weak light, if not no light at all. However, I'm not an expert in this area, and haven't done any tests...). 
+Connecting it as explained in the below table makes is possible to not have to cross any wires on the back of the D1 mini to the LED, as shown on the picture (Yellow being the GREEN pin). (I used 120 ohm resistors i had laying around which lowers the voltage enough - I think the 430 Ohm resistors included in the LED packet linked above would lover the voltage too much, and make for a weak light, if not no light at all. However, I'm not an expert in this area, and haven't done any tests...). 
 D1 mini pin | resistor | LED pin
 ------------|----------|--------
 D0 | 120 Ohm | RED
@@ -23,7 +23,7 @@ G | None | GROUND
 D1 | 120 Ohm | BLUE
 D2 | 120 Ohm | GREEN
 
-<img src="https://github.com/AronHetLam/ATEM_tally_light_with_ESP8266/blob/master/Wiki/DIY_guide/img/IMG_20200626_151429.jpg" alt="LED wireing (Yellow being the GREEN pin)" width="30%" height="30%">
+<img src="https://github.com/AronHetLam/ATEM_tally_light_with_ESP8266/blob/master/Wiki/DIY_guide/img/IMG_20200626_151429.jpg" alt="LED wiring (Yellow being the GREEN pin)" width="300px">
 
 ## Driver
 In order for the D1 mini to connect with your computer you need to install the following driver:
@@ -64,5 +64,9 @@ By now you should be all set to program the D1 mini by following these steps.
 3. Connect the D1 mini to your computer with a usb cable, and __select__ the new COM port that came up. You should now be connected to your board.
 4. Hit the __upload__ button (2nd button, with an arrow pointing right) and wait for the upload to finish. This can take a few minutes and red text will be shown in the console at the bottom of the window. It might show a few warnings but this is normal. The important part is that a small LED on the D1 mini board should start blinking after a while, while the console should print out percentages showing how far it is with uploading the program. It will tell you when it's done. 
 
-## Initial setup (WORK IN PROGRESS) 
+__Note:__ You can reset the WiFi settings of the chip by selecting "_Sketch + WiFi Settings_", and all settings be selecting "_All Flash Contents_" in the list under Tools -> Erase Flash: "_setting_" -> ...
+
+Remember to select "_Only Sketch_" again, so that future uploads doesn't erase settings unintentionally. 
+
+## Initial setup (WORK IN PROGRESS)
 See [__What does it do__](https://github.com/AronHetLam/ATEM_tally_light_with_ESP8266/wiki#what-does-it-do) section in README
