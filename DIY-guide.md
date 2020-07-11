@@ -71,7 +71,7 @@ Remember to select "_Only Sketch_" again, so that future uploads doesn't erase s
 ## Initial setup
 Once the program is uploaded to the ESP8266 the setup is done with a webpage it serves over WiFi where you are able to see status details, and perform the basic setup.
 
-1. Wait for the LED to turn __white__ (if it turns __pink__ instead, see [Unable-to-access-setup-page?](https://github.com/AronHetLam/ATEM_tally_light_with_ESP8266/wiki/DIY-guide/#unable-to-access-setup-page)
+1. Wait for the LED to turn __white__ (if it turns __pink__ instead, see [Unable-to-access-setup-page?](#unable-to-access-setup-page)
 2. Connect to the network named "__Tally light setup__" and open [192.168.4.1](HTTP://192.168.4.1) in a browser.
 3. Set tally name, number & mode, WiFi name & password, IP addresses for the tally light, and the IP address of your switcher.
 
