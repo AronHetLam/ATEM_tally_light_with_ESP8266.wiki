@@ -71,7 +71,7 @@ Remember to select "_Only Sketch_" again, so that future uploads doesn't erase s
 ## Initial setup
 Once the program is uploaded to the ESP8266 the setup is done with a webpage it serves over WiFi where you are able to see status details, and perform the basic setup.
 
-1. Wait for the LED to turn __white__ (if it turns __pink__ instead, see [Unable-to-access-setup-page?](#unable-to-access-setup-page)
+1. Wait for the LED to turn __white__ (if it turns __pink__ instead, see [Unable-to-access-setup-page?](#unable-to-access-setup-page))
 2. Connect to the network named "__Tally light setup__" and open [192.168.4.1](HTTP://192.168.4.1) in a browser.
 3. Set tally name, number & mode, WiFi name & password, IP addresses for the tally light, and the IP address of your switcher.
 
@@ -83,13 +83,13 @@ Once the program is uploaded to the ESP8266 the setup is done with a webpage it 
 
 Once set up correctly, it will automatically connect to your WiFi and swithcer when powered on.
 
-### Unable to access setup page?
+## Unable to access setup page?
 The "Tally light setup" network will be available if the tally light is unable to connect to WiFi, which is signalled with the light being white. When it's connected to a network, you need to access the setup page through it's assigned IP address. There are multiple options if you don't know the IP address.
 * Locate the IP address through you routers client list. See your routers manual for how to.
 * Connect the tally light to your computer, and open the Arduino IDE. Select the correct COM port, and open the serial monitor (top right button). Select "115200 baud" bottom right in the window, and press the reset button on the tally light. Once connected to WiFi it will print the IP settings.
 * Reset the WiFi settings.
 
-#### Reset WiFi settings
+### Reset WiFi settings
 If the IP settings are invalid, you'd need to either move the tally light out of range of your network or reset the WiFi settings in order to access the "Tally light setup" network.
 
 To reset the WiFi settings select "_Sketch + WiFi Settings_" in Tools -> Erase Flash: "_setting_" -> ... and reupload the program.
