@@ -64,7 +64,7 @@ By now you should be all set to program the D1 mini by following these steps.
 3. Connect the D1 mini to your computer with a usb cable, and __select__ the new COM port that came up. You should now be connected to your board.
 4. Hit the __upload__ button (2nd button, with an arrow pointing right) and wait for the upload to finish. This can take a few minutes and red text will be shown in the console at the bottom of the window. It might show a few warnings but this is normal. The important part is that a small LED on the D1 mini board should start blinking after a while, and the tally LED will flicker in red, while the console prints out how far it is with uploading the program. It will tell you when it's done in the blue bar above the console. If it fails the bar will turn orange and give an error message.
 
-__Note:__ You can reset the WiFi settings of the chip by selecting "_Sketch + WiFi Settings_", and all settings be selecting "_All Flash Contents_" in the list under Tools -> Erase Flash: "_setting_" -> ...
+__Note:__ You can reset the WiFi settings of the chip by selecting "_Sketch + WiFi Settings_", and all settings by selecting "_All Flash Contents_" in the list under Tools -> Erase Flash: "_setting_" -> ...
 
 Remember to select "_Only Sketch_" again, so that future uploads doesn't erase settings unintentionally. 
 
