@@ -73,9 +73,11 @@ Once the program is uploaded to the ESP8266 the setup is done with a webpage it 
 
 1. Wait for the LED to turn __white__ (if it turns __pink__ instead, see [Unable-to-access-setup-page?](#unable-to-access-setup-page))
 2. Connect to the network named "__Tally light setup__" and open [192.168.4.1](HTTP://192.168.4.1) in a browser.
-3. Set tally name, number & mode, WiFi name & password, IP addresses for the tally light, and the IP address of your switcher.
+3. Set tally name, number & mode, WiFi name & password, IP addresses for the tally light, and the IP address of your switcher or another tally unit already connected.
 
-    __WARNING:__ Don't leave the tally lights IP addresses static with values 255. A fresh chip will result in tallyNo and IPs being set to 255, which gives for an invalid configuration resulting in you being unable to reach the setup page. __Preferably__ you set a valid static IP, which you also add in your router, so that it doesn't collide with other devices. Disabling static IP will make it harder for you to change settings later on, as you need to find the IP address via the router first.
+    <img src="https://github.com/AronHetLam/ATEM_tally_light_with_ESP8266/blob/master/Wiki/DIY_guide/img/Setup_page.jpg" alt="Setup webpage"  width="600px">
+
+    __WARNING:__ Do NOT leave the tally lights IP addresses static with values 255. A fresh chip will result in tallyNo and IPs being set to 255, which gives for an invalid configuration resulting in you being unable to reach the setup page. __Preferably__ you set a valid static IP, which you also add in your router, so that it doesn't collide with other devices. Disabling static IP will make it harder for you to change settings later on, as you need to find the IP address via the router first.
 
 4. Hit __Save Changes__. You should get a success message. Wait for 5-10 seconds whereafter it reboots with the new settings applied. 
 
