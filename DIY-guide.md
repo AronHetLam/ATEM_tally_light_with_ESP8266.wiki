@@ -85,9 +85,11 @@ Once the program is uploaded to the ESP8266 the setup is done with a webpage it 
 
 Once set up correctly, it will automatically connect to your WiFi and swithcer when powered on.
 
-To get around the ATEM switchers' connection limit of 5-8 clients, v2.0 introduced Tally Server functionality. This makes the system only require one connection from the switcher. An example setup is shown in the diagram below. As this brings a lot of flexibility with how to connect the units, bear in mind that the ESP8266 isn't that powerful, and is limited to 5 clients each. (In some cases 5 might even be too many).
+To get around the ATEM switchers' connection limit of 5-8 clients, v2.0 introduced Tally Server functionality. This makes the system only require one connection from the switcher. An example setup is shown in the diagram below, where arrows indicate the direction of tally data from swtcher/tally unit to client tally unit.
 
 <img src="https://github.com/AronHetLam/ATEM_tally_light_with_ESP8266/blob/master/Wiki/DIY_guide/img/Example_setup.jpg" alt="Example setup with tally server functionality">
+
+NOTE: As this brings a lot of flexibility with how to connect the units, bear in mind that the ESP8266 isn't that powerful, and is limited to 5 clients each. (In some cases 5 might even be too many).
 
 ## Unable to access setup page?
 The "Tally light setup" network will be available if the tally light is unable to connect to WiFi, which is signalled with the light being white. When it's connected to a network, you need to access the setup page through it's assigned IP address. There are multiple options if you don't know the IP address.
