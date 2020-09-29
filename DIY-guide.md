@@ -25,7 +25,7 @@ D2 | 120 Ohm | GREEN
 
 <img src="https://github.com/AronHetLam/ATEM_tally_light_with_ESP8266/blob/master/Wiki/DIY_guide/img/IMG_20200626_151429.jpg" alt="LED wiring (Yellow being the GREEN pin)" width="300px">
 
-Support for a 2nd LED has later been added to the project. It can be optionally be connected as described in the following table.
+Support for a 2nd LED has later been added to the project. It can optionally be connected as described in the following table.
 D1 mini pin | resistor | LED pin
 ------------|----------|--------
 D4 | 120 Ohm | RED
