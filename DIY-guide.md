@@ -25,6 +25,14 @@ D2 | 120 Ohm | GREEN
 
 <img src="https://github.com/AronHetLam/ATEM_tally_light_with_ESP8266/blob/master/Wiki/DIY_guide/img/IMG_20200626_151429.jpg" alt="LED wiring (Yellow being the GREEN pin)" width="300px">
 
+Support for a 2nd LED has later been added to the project. It can be optionally be connected as described in the following table.
+D1 mini pin | resistor | LED pin
+------------|----------|--------
+D4 | 120 Ohm | RED
+G | None | GROUND
+D5 | 120 Ohm | GREEN
+D6 | 120 Ohm | BLUE
+
 ## Driver
 In order for the D1 mini to connect with your computer you need to install the following driver:
 - https://www.wemos.cc/en/latest/ch340_driver.html
