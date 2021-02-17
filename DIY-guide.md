@@ -16,6 +16,7 @@ The circuit itself is quite simple, but the size of it can make the soldering pr
 The LED has four pins - RED, GROUND, GREEN and BLUE - with the GROUND pin being the longest one. The pins for the colors needs to be connected with a resistor, or else the LED will burn out too soon as the voltage would be too high. To avoid shorts you should insulate the connections to the LED with eg. shrink flex or electrical tape.
 
 Connecting it as explained in the below table makes is possible to not have to cross any wires on the back of the D1 mini to the LED, as shown on the picture (Yellow being the GREEN pin). (I used 120 ohm resistors i had laying around which lowers the voltage enough - I think the 430 Ohm resistors included in the LED packet linked above would lover the voltage too much, and make for a weak light, if not no light at all. However, I'm not an expert in this area, and haven't done any tests...). 
+
 D1 mini pin | resistor | LED pin
 ------------|----------|--------
 D0 | 120 Ohm | RED
@@ -23,15 +24,27 @@ G | None | GROUND
 D1 | 120 Ohm | BLUE
 D2 | 120 Ohm | GREEN
 
-<img src="https://github.com/AronHetLam/ATEM_tally_light_with_ESP8266/blob/master/Wiki/DIY_guide/img/IMG_20200626_151429.jpg" alt="LED wiring (Yellow being the GREEN pin)" width="300px">
+<img src="img/IMG_20200626_151429.jpg" alt="LED wiring (Yellow being the GREEN pin)" width="300px">
 
 Support for a 2nd LED has later been added to the project. It can optionally be connected as described in the following table.
+
 D1 mini pin | resistor | LED pin
 ------------|----------|--------
 D4 | 120 Ohm | RED
 G | None | GROUND
 D5 | 120 Ohm | GREEN
 D6 | 120 Ohm | BLUE
+
+Neopixels are also supported, and would be connected as such:
+
+D1 mini pin | LED strip pin
+------------|--------
+D7 | Data in
+5V | 5V
+G | Ground
+
+With Neopixels, be aware of how many LEDs you connect, and how much current they draw. Please do your own reseach, as many solutions, products and tutorials exists. Some say max 10 LEDs!
+If you have addressable LEDs other than Neopixels, that are compatible with the FastLED library, you can change that in the code manually. (look for `FastLED.addLeds<NEOPIXEL, DATA_PIN>(leds, settings.neopixelsAmount)`).
 
 ## Driver
 In order for the D1 mini to connect with your computer you need to install the following driver:
@@ -40,7 +53,7 @@ In order for the D1 mini to connect with your computer you need to install the f
 ## Arduino IDE
 The Arduino IDE is used to program the D1 mini. You can download it for free at https://www.arduino.cc/en/Main/Software
 
-Once the Arduino IDE is installed two things needs to be done before we can program the D1 mini.
+Once the Arduino IDE is installed three things needs to be done before we can program the D1 mini.
 
 ### 1. setup ESP board manager
 In in order for the Arduino IDE to be able to program the D1 mini it needs a board manager to do so.
@@ -57,8 +70,13 @@ In in order for the Arduino IDE to be able to program the D1 mini it needs a boa
 5. search for __esp8266__ and click install. Once done, close the Boards Manager window.
 6. Select "__LOLIN(WEMOS) D1 R2 & mini__" in the list of boards through Tools -> Board:"_board name_" -> ...
 
-### 2. Download Tally light program files
-Now we need to download the the files containing the program for the tally light.
+### 2. Install FastLed library
+Since support for Neopixels was added, the program needs the FastLED library.
+1. Open the __Library Manager__ in Sketch -> Include Library -> Manage Libraries.
+2. Search for __FastLED__ and click install. Once done, close the Library Manager.
+
+### 3. Download Tally light program files
+Finally we need to download the the files containing the program for the tally light.
 
 1. Download the latest release [here](https://github.com/AronHetLam/ATEM_tally_light_with_ESP8266/releases/latest). Select __Source code (zip)__ and extract the zip files once the download has completed.
 2. Open the __Arduino__ sketch folder. By default created in __Documents/Arduino__ on your computer by the Arduino IDE.
@@ -83,7 +101,7 @@ Once the program is uploaded to the ESP8266 the setup is done with a webpage it 
 2. Connect to the network named "__Tally light setup__" and open [192.168.4.1](HTTP://192.168.4.1) in a browser.
 3. Set tally name, number & mode, WiFi name & password, IP addresses for the tally light, and the IP address of your switcher or another tally unit already connected.
 
-    <img src="https://github.com/AronHetLam/ATEM_tally_light_with_ESP8266/blob/master/Wiki/DIY_guide/img/Setup_page.jpg" alt="Setup webpage" width="600px">
+    <img src="img/Setup_page.jpg" alt="Setup webpage" width="600px">
 
     __WARNING:__ Do NOT leave the tally lights IP addresses static with values 255. A fresh chip will result in tallyNo and IPs being set to 255, which gives for an invalid configuration resulting in you being unable to reach the setup page. __Preferably__ you set a valid static IP, which you also add in your router, so that it doesn't collide with other devices. Disabling static IP will make it harder for you to change settings later on, as you need to find the IP address via the router first.
 
@@ -95,7 +113,7 @@ Once set up correctly, it will automatically connect to your WiFi and swithcer w
 
 To get around the ATEM switchers' connection limit of 5-8 clients, v2.0 introduced Tally Server functionality. This makes the system only require one connection from the switcher. An example setup is shown in the diagram below, where arrows indicate the direction of tally data from swtcher/tally unit to client tally unit.
 
-<img src="https://github.com/AronHetLam/ATEM_tally_light_with_ESP8266/blob/master/Wiki/DIY_guide/img/Example_setup.jpg" alt="Example setup with tally server functionality">
+<img src="img/Example_setup.jpg" alt="Example setup with tally server functionality">
 
 NOTE: As this brings a lot of flexibility with how to connect the units, bear in mind that the ESP8266 isn't that powerful, and is limited to 5 clients each. (In some cases 5 might even be too many).
 
