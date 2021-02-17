@@ -43,9 +43,9 @@ D7 | Data in
 5V | 5V
 G | Ground
 
-With Neopixels, be aware of how many LEDs you connect, regarding performance impact and how much current they draw. Currently the limit is set to 1000 LEDs, which theoretically take [30ms to update each time](https://github.com/FastLED/FastLED/wiki/Interrupt-problems), which is a lot when the ESP also needs time to process WiFi and tally data. The less LEDs the better performance, but at long as the WiFi stuff gets to run at least every 50ms it should be fine.
+With Neopixels, be aware of how many LEDs you connect, regarding performance impact and how much current they draw. Currently the limit is set to 1000 LEDs, which theoretically take [30ms to update each time](https://github.com/FastLED/FastLED/wiki/Interrupt-problems), which is a lot when the ESP also needs time to process WiFi and tally data. The less LEDs the better performance, but as long as the WiFi stuff gets to run at least every 50ms it should be fine.
 
-Regarding current, please do your own reseach, as many solutions, products and tutorials exists. Some say max 10 LEDs! My main problem is that I don't have a strip to test with myself.
+Regarding current, please do your own reseach, as many solutions, products and tutorials exists. Some say max 10 LEDs! My main problem is that I don't have a LED strip to test with myself.
 
 If you have addressable LEDs other than Neopixels, that are compatible with the FastLED library, you can change that in the code manually. (look for `FastLED.addLeds<NEOPIXEL, DATA_PIN>(leds, settings.neopixelsAmount)`).
 
