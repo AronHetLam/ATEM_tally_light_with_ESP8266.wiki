@@ -5,6 +5,7 @@ Here you can find documentation for features added to this repo's version of SKA
 The ATEM mini series introduced live streaming capabillities built into the ATEM switchers, also adding it to their protocol. These functions let you retrieve the streaming status.
 
 CMD: StRS
+
 Length: 2 bytes 
 
 ## uint16_t getStreamingStatusFlags();
