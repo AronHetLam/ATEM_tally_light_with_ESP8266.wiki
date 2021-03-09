@@ -1,7 +1,7 @@
 # TallyServer Arduino library
 Here you can find documentation for the TallyServer library, Which acts as a server/switcher for SKAARHOJ's ATEM libraries for Arduino.
 
-# Coonstructors
+# Constructors
 
 ## TallyServer()
 Construct TallyServer with default capacity of 5 clients.
@@ -9,7 +9,7 @@ Construct TallyServer with default capacity of 5 clients.
 ## TallyServer(int maxClients)
 Construct TallyServer with a client capacity of maxClinents.
 
-_int maxClients_: The max amount of clients to allow simultaniously.
+_int maxClients_: The max amount of clients to allow simultaneously.
 
 # Methods
 
