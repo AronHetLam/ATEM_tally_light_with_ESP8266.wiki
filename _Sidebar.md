@@ -2,7 +2,7 @@
 
 [DIY-guide](https://github.com/AronHetLam/ATEM_tally_light_with_ESP8266/wiki/DIY-guide)
 
-[Custom 3D-printed cases](https://github.com/AronHetLam/ATEM_tally_light_with_ESP8266/wiki/3D-cases)
+[Custom DIY cases](https://github.com/AronHetLam/ATEM_tally_light_with_ESP8266/wiki/DIY-cases)
 
 ***
 
