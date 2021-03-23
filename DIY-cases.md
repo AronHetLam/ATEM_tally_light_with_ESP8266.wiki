@@ -2,7 +2,7 @@
 
 Some users of this project have made their own custom 3D printed cases for their tally lights that they'd like to share. Here I gather list of those projects so that you can easily find one you'd like to make yourself, or just be inspired from. Be aware that not all forks have the latest version of the code, so make sure you get the code from [this repo](https://github.com/AronHetLam/ATEM_tally_light_with_ESP8266).
 
-Have a case that you'd like to be added? Post an [issue](https://github.com/AronHetLam/ATEM_tally_light_with_ESP8266/issues/new) with a link to the 3D files and a maybe photo.
+Have a case that you'd like to be added? Post an [issue](https://github.com/AronHetLam/ATEM_tally_light_with_ESP8266/issues/new) with a link to the 3D files and a maybe photo. Then I'll review it for inclusion.
 
 # Cases
 
