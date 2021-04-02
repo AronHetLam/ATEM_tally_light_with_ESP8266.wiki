@@ -4,6 +4,8 @@
 
 [Custom DIY cases](https://github.com/AronHetLam/ATEM_tally_light_with_ESP8266/wiki/DIY-cases)
 
+[Tally test server](https://github.com/AronHetLam/ATEM_tally_light_with_ESP8266/wiki/Tally-test-server)
+
 ***
 
 ### Library documentation
