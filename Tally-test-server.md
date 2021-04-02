@@ -2,6 +2,6 @@ For testing tally lights when you're not actually with an ATEM switcher, you can
 
 You can scroll through the tally states by pressing enter in the serial monitor. Make sure you're sending a CR (\\r). It'll send the same tally state to all tally lights, no matter the tally number.
 
-![](img\Tally_server_serial.jpg)
+![](img/Tally_server_serial.jpg)
 
 Settings will carry over from this and the main program for compatability, unless you choose to erase it all when uploading.
