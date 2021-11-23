@@ -4,16 +4,10 @@ Even though this is a DIY electronics project, no coding is required at all, and
 ## Parts Needed
 As I bought my parts of a small Danish website those links would be invalid for most people. Instead, here are some Amazon links to similar components (__DISCLAIMER:__ I take no responsibility for the components you choose to buy, you do so at your own risk!).
 
-- [D1 mini (ESP8266)](https://www.amazon.com/IZOKEE-NodeMcu-Internet-Development-Compatible/dp/B076F53B6S/ref=sr_1_4?dchild=1&keywords=d1+mini&qid=1593846640&sr=8-4) - Make sure to get one with 4M Bytes of flash (not D1 mini lite with only 1M Byte flash!)
-
-    Optionally you can get the [D1 mini pro (ESP8266)](https://www.amazon.com/Mayata-Pro-16-esp8266-wireless-antenna/dp/B07G9HZ5LM/ref=sr_1_4?keywords=d1%2Bmini%2Bpro&qid=1637686888&sr=8-4&th=1) instead which should have better WiFi range as it has an external antenna.
-
+- [D1 mini (ESP8266)](https://www.amazon.com/IZOKEE-NodeMcu-Internet-Development-Compatible/dp/B076F53B6S/ref=sr_1_4?dchild=1&keywords=d1+mini&qid=1593846640&sr=8-4) - Make sure to get one with 4M Bytes of flash (not D1 mini lite with only 1M Byte flash!)<br>Optionally you can get the [D1 mini pro (ESP8266)](https://www.amazon.com/Mayata-Pro-16-esp8266-wireless-antenna/dp/B07G9HZ5LM/ref=sr_1_4?keywords=d1%2Bmini%2Bpro&qid=1637686888&sr=8-4&th=1) instead which should have better WiFi range as it has an external antenna.
 - [RGB LED - Common Cathode](https://www.amazon.com/EDGELEC-Tri-Color-Multicolor-Diffused-Resistors/dp/B077XGF3YR/ref=sr_1_2?dchild=1&keywords=RGB+led&qid=1593845014&sr=8-2) - I was able to buy them separately at home, but on Amazon i can only find packs with 100 LEDs...
-
 - [Three 120 ohm resistors per unit.](https://www.amazon.com/EDGELEC-Resistor-Tolerance-Resistance-Optional/dp/B07HDF7FYK/ref=sr_1_4?dchild=1&keywords=120+ohm+resistor&qid=1593907466&sr=8-4) (120 ohm resistors is what I had laying around...)
-
 - USB to Micro USB cable and a 5V power source (one per unit).
-
 - And of cause solder and a soldering iron.
 
 ## Soldering the circuit
