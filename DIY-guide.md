@@ -71,7 +71,10 @@ In in order for the Arduino IDE to be able to program the D1 mini it needs a boa
     Then close the preferences window.
 
 4. Open the __Boards Manager__ window in Tools -> Board:"_board name_" -> Boards Manager...
-5. search for __esp8266__ and click install. Once done, close the Boards Manager window.
+5. search for __esp8266__, select version `2.7.4`, and click install. Once done, close the Boards Manager window.
+    
+    __NOTE__: using version `2.7.4` is important if you want to use Neopixels. 
+
 6. Select "__LOLIN(WEMOS) D1 R2 & mini__" in the list of boards through Tools -> Board:"_board name_" -> ...
 7. Select "__v2 Higher Bandwith__" in the list of lwIP variants through Tools -> lwIP Variant:"_variant_" -> ...
 
