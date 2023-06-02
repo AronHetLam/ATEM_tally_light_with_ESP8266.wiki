@@ -1,6 +1,10 @@
 # Introduction to DIY guide.
 Even though this is a DIY electronics project, no coding is required at all, and only a limited amount of soldering is needed. The D1 mini board (with the ESP8266 WiFi module) handles powering the chip via USB, and enables uploading the firmware over the same USB connection from PC or Mac.
 
+Josh from [@Budget Church Livestreaming](https://www.youtube.com/@budget-church-livestreaming) has made a great tutorial, covering the main parts of the build process. Check out his [video](https://www.youtube.com/watch?v=238HlUx3dgI)!
+
+[<img src="https://img.youtube.com/vi/238HlUx3dgI/0.jpg" alt="Josh's video tutorial" width="250px">](https://www.youtube.com/watch?v=238HlUx3dgI)
+
 ## Parts Needed
 As I bought my parts of a small Danish website those links would be invalid for most people. Instead, here are some Amazon links to similar components (__DISCLAIMER:__ I take no responsibility for the components you choose to buy, you do so at your own risk!).
 
