@@ -58,7 +58,15 @@ If you have addressable LEDs other than Neopixels, that are compatible with the 
 In order for the D1 mini to connect with your computer you need to install the following driver:
 - https://www.wemos.cc/en/latest/ch340_driver.html
 
-## Arduino IDE
+## Flashing the firmware
+
+Try out the new [Web installer](https://aronhetlam.github.io/ATEM_tally_light_with_ESP8266/install) if you use de described pin configuration, and don't need to change any of the code. In this case you can skip the **Arduino IDE** step.
+
+Otherwise, press the arrow below, and flash the board through the **Arduino IDE**.
+
+<details>
+<summary><h2>Arduino IDE</h2></summary>
+
 The Arduino IDE is used to program the D1 mini. You can download it for free at https://www.arduino.cc/en/Main/Software
 
 Once the Arduino IDE is installed three things needs to be done before we can program the D1 mini.
@@ -106,6 +114,8 @@ __Note:__ You can reset the WiFi settings of the chip by selecting "_Sketch + Wi
 
 Remember to select "_Only Sketch_" again, so that future uploads doesn't erase settings unintentionally. 
 
+</details>
+
 ## Initial setup
 Once the program is uploaded to the ESP8266 the setup is done with a webpage it serves over WiFi where you are able to see status details, and perform the basic setup.
 
@@ -127,6 +137,7 @@ Once set up correctly, it will automatically connect to your WiFi and switcher w
 
 ### Like my work?
 Consider supporting by bying me a coffee
+
 <a href="https://www.buymeacoffee.com/aronhetlam" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" style="height: 60px !important;width: 217px !important;" ></a>
 
 ## Unlimited tally lights
