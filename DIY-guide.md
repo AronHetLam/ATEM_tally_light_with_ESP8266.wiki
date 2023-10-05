@@ -65,7 +65,7 @@ Try out the new [Web installer](https://aronhetlam.github.io/ATEM_tally_light_wi
 Otherwise, press the arrow below, and flash the board through the **Arduino IDE**.
 
 <details>
-<summary><h2>Arduino IDE</h2></summary>
+<summary><h3>Arduino IDE</h3></summary>
 
 The Arduino IDE is used to program the D1 mini. You can download it for free at https://www.arduino.cc/en/Main/Software
 
